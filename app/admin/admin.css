@@ -1,0 +1,41 @@
+.admin-dashboard { padding-block: 38px 60px; }
+.admin-header, .admin-booking-title { display: flex; justify-content: space-between; align-items: center; gap: 14px; }
+.admin-header h1, .admin-login h1 { font-size: clamp(26px, 6vw, 42px); line-height: 1.11; margin-top: 7px; }
+.admin-login { min-height: 100svh; display: grid; align-content: center; justify-items: center; padding: 20px; }
+.admin-login > section { width: min(100%, 460px); }
+.admin-login details { margin-top: 22px; }
+.admin-box { padding: 20px; min-width: 0; }
+.admin-box p { margin-top: 5px; overflow-wrap: anywhere; }
+.admin-form { display: grid; gap: 13px; margin-top: 15px; }
+.admin-form label { display: grid; gap: 4px; }
+.admin-form input, .admin-form select, .admin-date input, .admin-actions select {
+  width: 100%; min-width: 0; color: #fff; border: 1px solid #675a87; border-radius: 6px; background: #181125; padding: 8px 10px;
+}
+.admin-nav, .admin-date, .admin-actions, .admin-actions form { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; }
+.admin-nav { margin-block: 20px; }
+.admin-nav a { color: #d7c7ff; font-weight: 700; padding: 6px 10px; border: 1px solid #4b3e66; border-radius: 5px; }
+.admin-date input { width: auto; }
+.admin-actions .button, .admin-date .button { min-height: 38px; padding-inline: 10px; font-size: 13px; }
+.admin-actions select { width: auto; }
+.admin-actions { margin-top: 12px; }
+.admin-actions summary, .admin-login summary { color: #d7c7ff; cursor: pointer; }
+.admin-actions details form { margin-top: 8px; }
+.admin-form .admin-check, .admin-check { display: inline-flex; gap: 6px; align-items: center; }
+.admin-form .admin-check input, .admin-check input { width: auto; }
+.admin-notice { padding: 10px; border-radius: 6px; background: #3b2c58; color: #f1e8ff; margin-top: 12px; }
+.admin-section { margin-top: 28px; scroll-margin-top: 16px; }
+.admin-section h2 { margin-bottom: 10px; }
+.admin-metrics, .admin-bookings, .admin-stations { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 220px),1fr)); gap: 12px; }
+.admin-metrics > div { padding: 16px; }
+.admin-metrics dd { margin: 0; font-size: 26px; font-weight: 830; }
+.admin-bookings { grid-template-columns: repeat(auto-fit,minmax(min(100%, 305px),1fr)); }
+.admin-note { color: #bcb2cc; }
+.admin-stations .button { margin-top: 7px; align-self: end; }
+.admin-new { max-width: 420px; }
+.content-rows { border: 1px solid #4b3e66; border-radius: 8px; padding: 14px; display: grid; gap: 12px; min-width: 0; }
+.content-rows legend { color: #d7c7ff; font-weight: 700; padding-inline: 6px; }
+.content-row { display:grid;gap:10px;padding:12px;border:1px solid #3a304d;border-radius:8px; }
+.admin-dashboard #copy,.admin-dashboard #games,.admin-dashboard #tournaments { margin-block: 26px; }
+.admin-dashboard #copy>.panel,.admin-dashboard #games>.panel,.admin-dashboard #tournaments>.panel { margin-block: 12px; }
+.admin-dashboard .contact-form select { width:100%;background:#181125;color:#fff;border:1px solid #675a87;border-radius:6px;padding:10px; }
+.admin-dashboard .contact-form input[type=checkbox] { width:auto;display:inline-block; }
